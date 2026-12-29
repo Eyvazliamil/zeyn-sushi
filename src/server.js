@@ -10,6 +10,8 @@ const multer = require('multer');
 const { z } = require('zod');
 
 const db = require('./db');
+const { ensureSeeded } = require('./seed');
+ensureSeeded();
 const {
   encryptText,
   decryptText,
